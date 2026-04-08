@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>Ygz4cJtoFtJDb+znn8mY4BD9J2eTyL3qHj2x1bST3oE=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1576191_demo.demorole</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>demorole</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-07 16:24:46</sys_created_on>
+        <sys_id>4ea9d625539af210e05b18b0a0490e64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1576191_demo.demorole</sys_name>
+        <sys_package display_value="demo" source="x_1576191_demo">328769ad5356f210e05b18b0a0490e06</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="demo">328769ad5356f210e05b18b0a0490e06</sys_scope>
+        <sys_update_name>sys_user_role_4ea9d625539af210e05b18b0a0490e64</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-07 16:24:46</sys_updated_on>
+    </sys_user_role>
+</record_update>
